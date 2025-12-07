@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakal Hizmetleri - BarbarX</title>
+
+    <link href="css/style.css" rel="stylesheet">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body { padding-top: 90px; background:#f5f5f5; }
+
+        .service-img {
+            width:100%;
+            max-width:550px;
+            border-radius:12px;
+            box-shadow:0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .price-box {
+            background:white;
+            padding:20px;
+            border-radius:12px;
+            box-shadow:0 4px 15px rgba(0,0,0,0.1);
+            max-width:300px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR (diğer sayfalarla birebir aynı görünüm) -->
+<nav class="navbar navbar-expand-lg navbar-dark" style="background:#1d2434; position:fixed; top:0; width:100%; z-index:999;">
+    <div class="container-fluid">
+
+        <a href="index.html" class="navbar-brand" style="font-size:32px; font-weight:700;">
+            Barbar<span style="color:#D5B981;">X</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarCollapse">
+            <ul class="navbar-nav ml-auto">
+
+                <li class="nav-item"><a class="nav-link" href="index.html">ANA SAYFA</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">HAKKIMIZDA</a></li>
+                <li class="nav-item"><a class="nav-link" href="mission-vision.html">MİSYON & VİZYON</a></li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">ÜRÜNLERİMİZ</a>
+                    <div class="dropdown-menu">
+                        <a href="hair-services.html" class="dropdown-item">Saç Hizmetleri</a>
+                        <a href="beard-services.html" class="dropdown-item active">Sakal Hizmetleri</a>
+                        <a href="skincare-services.html" class="dropdown-item">Cilt Bakımı</a>
+                    </div>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">BİRİMLERİMİZ</a>
+                    <div class="dropdown-menu">
+                        
+            
+                        <a href="customer-relations.html" class="dropdown-item">Müşteri İlişkileri</a>
+                        <a href="team.html" class="dropdown-item">Berber Ekibi</a>
+                    </div>
+                </li>
+
+                <li class="nav-item"><a class="nav-link" href="announcements.html">DUYURULAR</a></li>
+                <li class="nav-item"><a class="nav-link" href="charts.html">İSTATİSTİKLER</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">İLETİŞİM</a></li>
+                <li class="nav-item"><a class="nav-link" href="admin-giris.html">ADMİN PANELİ</a></li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- SAYFA İÇERİĞİ -->
+<div class="container mt-4">
+
+    <h1 class="mb-4" style="color:#1d2434;">Sakal Hizmetleri</h1>
+
+    <div class="row">
+
+        <!-- Fotoğraf -->
+        <div class="col-lg-6 text-center mb-4">
+            <img src="img/service-2.jpg" alt="Sakal Hizmeti" class="service-img">
+        </div>
+
+        <!-- Açıklama + özellik + fiyat -->
+        <div class="col-lg-6">
+            <p class="lead">
+                Sakalın yüz şekline en uygun biçimde tasarlanması, çizgilerin belirginleştirilmesi
+                ve profesyonel bakım uygulamaları ile keskin, temiz ve bakımlı bir görünüm sağlıyoruz.
+            </p>
+
+            <h4>Hizmet Özellikleri</h4>
+            <ul>
+                <li>Profesyonel sakal tasarımı</li>
+                <li>Keskin kontür & çizgi belirleme</li>
+                <li>Sıcak havlu ile rahatlatıcı bakım</li>
+                <li>Sakal boyama ve ton eşitleme</li>
+                <li>Sakal bakım yağı uygulaması</li>
+            </ul>
+
+            <div class="price-box mt-4">
+                <h5 style="color:#1d2434; font-weight:600;">Fiyat Bilgisi</h5>
+                <p style="font-size:22px; font-weight:700; color:#D5B981;">250₺</p>
+                <small>Bakımlı ve keskin bir sakal görünümü için ideal</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- JS -->
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+  <div class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-7">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="footer-contact">
+                                    <h2>Salon Adresi</h2>
+                                    <p><i class="fa fa-map-marker-alt"></i>123 Sokak, İstanbul, Türkiye</p>
+                                    <p><i class="fa fa-phone-alt"></i>+90 555 555 55 55</p>
+                                    <p><i class="fa fa-envelope"></i>info@barbarx.com</p>
+                                    <div class="footer-social">
+                                        <a href=""><i class="fab fa-twitter"></i></a>
+                                        <a href=""><i class="fab fa-facebook-f"></i></a>
+                                        <a href=""><i class="fab fa-youtube"></i></a>
+                                        <a href=""><i class="fab fa-instagram"></i></a>
+                                        <a href=""><i class="fab fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <div class="footer-link">
+                                    <h2>Hızlı Bağlantılar</h2>
+                                    <a href="">Kullanım Şartları</a>
+                                    <a href="">Gizlilik Politikası</a>
+                                    <a href="">Çerezler</a>
+                                    <a href="">Yardım</a>
+                                    <a href="">SSS</a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5">
+                        <div class="footer-newsletter">
+                            <h2>Bülten</h2>
+                            <p>
+                                Kampanyalardan haberdar olmak için e-posta adresinizi bırakabilirsiniz.
+                            </p>
+                            <div class="form">
+                                <input class="form-control" placeholder="Email adresiniz">
+                                <button class="btn">Gönder</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="container copyright">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p>&copy; <a href="#">BarbarX</a>, Tüm Hakları Saklıdır.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <p>Tasarım: <a href="https://htmlcodex.com">HTML Codex</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+</body>
+</html>
